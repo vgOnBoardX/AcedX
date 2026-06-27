@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("ASSETS/IMAGES/book\ copy.jpg");
+    height: 80vh;
+    object-fit: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.banner-heading{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 70px;
+}
+.ai{
+    height: 60vh;
+    object-fit: cover;
+}
+.sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}

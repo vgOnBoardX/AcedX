@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#save{
+    background-color: #E3EEFF;
+
+}
+body{
+    background-color: #FFFFFF;
+}
+.images{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+
+}
+
+.card:hover{
+    transform: translateY(-2px);
+    transition: 0.2s;
+    cursor: pointer;
+}
+.course{
+     text-shadow: 0px 0px 18px #fff;
+     font-size: 60px;
+}
+
+.card{
+    width: 12 rem;
+}
+
+/* Auth nav greeting */
+.nav-user-greeting {
+    font-size: .9rem;
+    color: #1E293B;
+}

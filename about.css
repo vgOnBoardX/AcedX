@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FFFFFF;
+}
+#banner{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("ASSETS/IMAGES/education (2).jpg");
+    height: 80vh;
+    object-fit: cover;
+    background-position: center;
+}
+#about{
+    font-size: 60px;
+}
+#card1{
+   background:  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("ASSETS/IMAGES/Ai\ Icon.jpg");
+   height: 80vh;
+   background-position: center;
+   object-fit: cover;
+}
+#card-body{
+    margin-top: 40vh;
+}
+#card-link:hover{
+    transform: scale(2px);
+}
+
+.carousel-item img{
+            height: 70vh;
+            width: 100%;
+            object-fit: cover;
+}
+
+.carousel-inner{
+    box-shadow: 2px 10px 14px rgba(0,0,0,0.6);
+}
+.carousel-heading{
+    text-shadow: 1px 3px 6px rgba(0,0,0,0.4);
+}
+.card{
+     box-shadow: 2px 4px 8px rgba(0,0,0,0.2);
+}
+.card-img-top{
+    object-fit: cover;
+    height: 200px;
+}
