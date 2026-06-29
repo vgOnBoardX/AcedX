@@ -20,8 +20,49 @@
 }
 .sidebar {
     position: sticky;
-    top: 0;
-    height: 100vh;
+    top: 80px;
+    height: calc(100vh - 80px);
+    overflow-y: auto;
+    padding-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Sidebar links vertical alignment on desktop */
+@media (min-width: 768px) {
+    .sidebar .offcanvas-body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 0;
+        width: 100%;
+    }
+
+    .sidebar .offcanvas-body > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 0;
+    }
+
+    .sidebar .offcanvas-body a {
+        width: 100%;
+        text-align: center;
+        padding: 0.6rem 0.5rem;
+        border: none !important;
+        border-radius: 0 !important;
+        border-bottom: 1px solid #e8edf5 !important;
+        transition: background 0.2s ease, color 0.2s ease;
+        font-size: 0.82rem;
+        letter-spacing: 0.04em;
+    }
+
+    .sidebar .offcanvas-body a:hover {
+        background: #f0f6ff;
+        color: #0d6efd !important;
+    }
 }
 
 /* =====================================================
