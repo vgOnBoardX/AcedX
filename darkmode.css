@@ -269,6 +269,25 @@ select {
 }
 
 /* ============================================================
+   DARK MODE — OFFCANVAS (Mobile Sidebar)
+   ============================================================ */
+[data-theme="dark"] .offcanvas,
+[data-theme="dark"] .offcanvas-md,
+[data-theme="dark"] .offcanvas-lg,
+[data-theme="dark"] .offcanvas-sm {
+    background-color: #1e293b !important;
+    border-color: #334155 !important;
+}
+
+[data-theme="dark"] .offcanvas-header {
+    border-bottom-color: #334155 !important;
+}
+
+[data-theme="dark"] .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* ============================================================
    DARK MODE — TYPOGRAPHY
    ============================================================ */
 [data-theme="dark"] h1,

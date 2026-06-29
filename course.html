@@ -66,21 +66,34 @@
     </div>
 
     <div class="container-fluid">
+        <!-- Mobile Toggle Button (only visible < md) -->
+        <div class="d-md-none p-3 border-bottom d-flex align-items-center justify-content-between mb-4">
+            <h5 class="m-0 text-primary fw-bold">Browse Courses</h5>
+            <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="offcanvas" data-bs-target="#courseSidebar">
+                <i class="fa-solid fa-list-ul me-2"></i>Menu
+            </button>
+        </div>
 
         <div class="row">
-
-            <!-- Sidebar -->
-            <div class=" sidebar col-12 col-md-3 col-lg-2 d-flex justify-content-center flex-column text-center">
-                <h2 class="pb-4 text-primary">Courses</h2>
-
-                <a href="#robotics" class="fs-6 text-decoration-none pb-3 text-primary-emphasis">AI & ROBOTICS</a>
-                <a href="#ml" class="fs-6 text-decoration-none pb-3 text-primary-emphasis">MACHINE LEARNING</a>
-                <a href="#g_ai" class="fs-6 text-decoration-none pb-3 text-primary-emphasis">GENERATIVE AI</a>
-                <a href="#cys" class="fs-6 text-decoration-none pb-3 text-primary-emphasis">CYBERSECURITY</a>
-                <a href="#html_css" class="fs-6 text-decoration-none pb-3 text-primary-emphasis">HTML & CSS</a>
-                <a href="#js" class="fs-6 text-decoration-none pb-3 text-primary-emphasis">JAVASCRIPT</a>
-                <a href="#dm" class="fs-6 text-decoration-none pb-3 text-primary-emphasis">DIGITAL MARKETING</a>
-                <a href="#dbs" class="fs-6 text-decoration-none pb-3 text-primary-emphasis">DATABASE</a>
+            <!-- Sidebar (Offcanvas on mobile, column on desktop) -->
+            <div class="sidebar offcanvas-md offcanvas-start col-md-3 col-lg-2" tabindex="-1" id="courseSidebar">
+                <div class="offcanvas-header d-md-none border-bottom">
+                    <h5 class="offcanvas-title text-primary fw-bold">Courses</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#courseSidebar" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body pt-md-4">
+                    <h2 class="pb-4 text-primary text-center d-none d-md-block">Courses</h2>
+                    <div class="d-flex flex-row flex-wrap justify-content-center flex-md-column gap-2 gap-md-0 text-center">
+                        <a href="#robotics" class="fs-6 text-decoration-none pb-md-3 text-primary-emphasis">AI & ROBOTICS</a>
+                        <a href="#ml" class="fs-6 text-decoration-none pb-md-3 text-primary-emphasis">MACHINE LEARNING</a>
+                        <a href="#g_ai" class="fs-6 text-decoration-none pb-md-3 text-primary-emphasis">GENERATIVE AI</a>
+                        <a href="#cys" class="fs-6 text-decoration-none pb-md-3 text-primary-emphasis">CYBERSECURITY</a>
+                        <a href="#html_css" class="fs-6 text-decoration-none pb-md-3 text-primary-emphasis">HTML & CSS</a>
+                        <a href="#js" class="fs-6 text-decoration-none pb-md-3 text-primary-emphasis">JAVASCRIPT</a>
+                        <a href="#dm" class="fs-6 text-decoration-none pb-md-3 text-primary-emphasis">DIGITAL MARKETING</a>
+                        <a href="#dbs" class="fs-6 text-decoration-none pb-md-3 text-primary-emphasis">DATABASE</a>
+                    </div>
+                </div>
             </div>
 
             <!-- Main Content -->
