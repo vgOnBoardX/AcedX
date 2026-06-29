@@ -104,22 +104,20 @@ function updateNavAuth() {
 
   if (user) {
     btnContainer.innerHTML = `
-      <div class="d-flex align-items-center gap-2">
-        <span class="nav-user-greeting fw-semibold">
+      <div class="d-grid d-lg-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <span class="nav-user-greeting fw-semibold text-center text-lg-start mb-2 mb-lg-0">
           <i class="fa-solid fa-circle-user me-1 text-primary"></i>Hi, ${user.firstName}!
         </span>
         <button id="logout-btn" type="button" class="btn btn-danger btn-sm rounded-pill px-3">
           <i class="fa-solid fa-right-from-bracket me-1"></i>Logout
         </button>
       </div>`;
-    document.getElementById('logout-btn').addEventListener('click', () => Auth.logout('home.html'));
+    document.getElementById('logout-btn').addEventListener('click', () => Auth.logout('index.html'));
   } else {
     btnContainer.innerHTML = `
-      <button type="button" class="btn btn-light border-0 rounded me-2">
-        <a class="text-black text-decoration-none" href="signup.html">Sign Up</a>
-      </button>
-      <button type="button" class="btn btn-dark border-0 rounded ms-1">
-        <a class="text-white text-decoration-none" href="login.html">Login</a>
-      </button>`;
+      <div class="d-grid d-lg-flex gap-2 mt-3 mt-lg-0">
+        <a class="btn btn-light border-0 rounded px-4 fw-semibold text-dark" href="signup.html">Sign Up</a>
+        <a class="btn btn-dark border-0 rounded px-4 fw-semibold text-white" href="login.html">Login</a>
+      </div>`;
   }
 }

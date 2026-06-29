@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // If already logged in, go to home
   if (Auth.isLoggedIn()) {
-    window.location.href = 'home.html';
+    window.location.href = 'index.html';
   }
 
   // Password show/hide toggle
@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', function () {
       alertBox.innerHTML = '<i class="fa-solid fa-circle-check"></i> Login successful! Redirecting…';
       alertBox.classList.remove('d-none');
       setTimeout(function () {
-        window.location.href = 'home.html';
+        window.location.href = 'index.html';
       }, 1200);
     } else {
       var alertBox = document.getElementById('login-alert');
