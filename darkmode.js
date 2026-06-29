@@ -1,12 +1,12 @@
 /* ============================================================
-   EduX – Dark Mode Script
+   AcedX – Dark Mode Script
    - Apply theme to <html data-theme> BEFORE first paint
-   - Persist to localStorage as "edux_theme"
+   - Persist to localStorage as "acedx_theme"
    - Wire toggle button after DOM ready
    ============================================================ */
 
 (function () {
-    var STORAGE_KEY = 'edux_theme';
+    var STORAGE_KEY = 'acedx_theme';
     var DARK = 'dark';
 
     /* ── 1. Apply immediately (before paint) to prevent flash ── */

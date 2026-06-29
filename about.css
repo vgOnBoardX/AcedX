@@ -1,78 +1,134 @@
 /* ============================================================
-   EduX — About Page Professional Stylesheet
+   AcedX — About Page · Professional Clean Redesign
    ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+
+:root {
+    --blue:      #2563EB;
+    --blue-dark: #1D4ED8;
+    --blue-light:#EFF6FF;
+    --blue-mid:  #DBEAFE;
+    --navy:      #0F172A;
+    --slate-900: #1E293B;
+    --slate-700: #334155;
+    --slate-500: #64748B;
+    --slate-400: #94A3B8;
+    --slate-200: #E2E8F0;
+    --slate-100: #F1F5F9;
+    --slate-50:  #F8FAFC;
+    --white:     #FFFFFF;
+    --font:      'Inter', -apple-system, sans-serif;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-pill: 999px;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.07), 0 1px 2px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+    --shadow-lg: 0 12px 40px rgba(0,0,0,0.10);
+    --shadow-xl: 0 24px 64px rgba(0,0,0,0.12);
+    --trans:     all 0.22s ease;
+}
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
-    font-family: 'Inter', sans-serif;
-    background-color: #f8fafc;
-    color: #1e293b;
+    font-family: var(--font);
+    background-color: var(--white);
+    color: var(--slate-900);
     line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
 }
 
-/* ── Hero Banner ──────────────────────────────────────────── */
+/* ── Section label ─────────────────────────────────────────── */
+.section-label {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--blue);
+    background: var(--blue-light);
+    border: 1px solid var(--blue-mid);
+    padding: 4px 14px;
+    border-radius: var(--radius-pill);
+    margin-bottom: 1rem;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   HERO BANNER
+══════════════════════════════════════════════════════════════ */
 #banner {
-    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    background: linear-gradient(rgba(15,23,42,0.72), rgba(15,23,42,0.80)),
                 url("ASSETS/IMAGES/education (2).jpg");
-    height: 70vh;
+    height: 68vh;
     background-size: cover;
     background-position: center;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
+    border-bottom: 4px solid var(--blue);
 }
+#banner > div { position: relative; z-index: 1; }
 
 #about {
-    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-size: clamp(2.4rem, 6vw, 4.2rem);
     font-weight: 800;
     letter-spacing: -2px;
     color: #fff;
-    text-shadow: 0 4px 24px rgba(0,0,0,0.3);
+    line-height: 1.1;
 }
-
 .banner-sub {
-    font-size: 1.1rem;
-    color: rgba(255,255,255,0.8);
-    margin-top: 0.8rem;
+    font-size: 1.08rem;
+    color: rgba(255,255,255,0.7);
+    margin-top: 0.9rem;
     font-weight: 400;
 }
 
-/* ── About / Who We Are ───────────────────────────────────── */
+/* ═══════════════════════════════════════════════════════════
+   ABOUT INTRO
+══════════════════════════════════════════════════════════════ */
 .about-intro-section {
     padding: 5rem 0;
-    background: #fff;
+    background: var(--white);
+    border-bottom: 1px solid var(--slate-200);
 }
-
 .about-intro-section h1 {
-    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
     font-weight: 800;
-    color: #0f172a;
+    color: var(--navy);
     letter-spacing: -0.5px;
+    margin-bottom: 1.1rem;
+    line-height: 1.2;
+}
+.about-intro-section p {
+    font-size: 0.97rem;
+    color: var(--slate-500);
+    line-height: 1.85;
+    max-width: 700px;
     margin-bottom: 1rem;
 }
 
-.about-intro-section p {
-    font-size: 0.97rem;
-    color: #475569;
-    line-height: 1.8;
-    max-width: 700px;
-}
-
-/* ── Blog Feature Card ────────────────────────────────────── */
+/* Blog Feature Card */
 #card1 {
-    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    background: linear-gradient(rgba(15,23,42,0.60), rgba(15,23,42,0.80)),
                 url("ASSETS/IMAGES/Ai Icon.jpg");
     height: 100%;
     min-height: 320px;
     background-size: cover;
     background-position: center;
-    border-radius: 20px;
+    border-radius: var(--radius-lg);
     border: none;
     overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    transition: var(--trans);
 }
-
+#card1:hover {
+    box-shadow: var(--shadow-xl);
+    transform: translateY(-3px);
+}
 #card-body {
     display: flex;
     flex-direction: column;
@@ -80,174 +136,206 @@ body {
     height: 100%;
     min-height: 320px;
     padding: 2rem;
+    background: linear-gradient(to top, rgba(15,23,42,0.95) 0%, transparent 60%);
 }
-
 #blog-btn {
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
-    padding: 6px 16px;
-    border-radius: 999px;
+    padding: 5px 14px;
+    border-radius: var(--radius-pill);
     align-self: flex-start;
     margin-bottom: 0.8rem;
+    background: rgba(37,99,235,0.85) !important;
+    color: #fff !important;
 }
-
 #card-body h3 {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 700;
     line-height: 1.4;
     margin-bottom: 1rem;
+    color: #fff !important;
 }
-
 #card-link {
-    font-size: 0.95rem;
-    font-weight: 700;
+    font-size: 0.9rem;
+    font-weight: 600;
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    transition: gap 0.2s ease;
+    gap: 7px;
+    transition: gap 0.2s ease, opacity 0.2s;
+    color: #93C5FD !important;
+    text-decoration: none;
 }
-#card-link:hover { gap: 14px; }
+#card-link:hover { gap: 14px; opacity: 0.85; }
 
-/* ── Solutions Section ────────────────────────────────────── */
+/* ═══════════════════════════════════════════════════════════
+   SOLUTIONS SECTION
+══════════════════════════════════════════════════════════════ */
 .solutions-section {
     padding: 5rem 0;
-    background: #f8fafc;
+    background: var(--slate-50);
+    border-top: 1px solid var(--slate-200);
+    border-bottom: 1px solid var(--slate-200);
 }
-
 .solutions-section h1 {
-    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
     font-weight: 800;
-    color: #0f172a;
+    color: var(--navy);
     letter-spacing: -0.5px;
     text-align: center;
     margin-bottom: 3rem;
+    line-height: 1.2;
 }
-
 .solution-card {
-    background: #fff;
-    border: 1px solid #e8edf5;
-    border-radius: 20px;
-    padding: 2.5rem 2rem;
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: var(--radius-lg);
+    padding: 2.4rem 2rem;
     height: 100%;
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    transition: var(--trans);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
 }
-
+.solution-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 3px;
+    background: var(--blue);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+}
 .solution-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 20px 50px rgba(96,123,169,0.15);
-    border-color: #bfdbfe;
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--blue-mid);
 }
+.solution-card:hover::before { transform: scaleX(1); }
 
 .solution-icon {
-    font-size: 3rem;
-    color: #607ba9;
+    font-size: 2.6rem;
+    color: var(--blue);
     margin-bottom: 1.2rem;
     display: block;
+    transition: var(--trans);
 }
+.solution-card:hover .solution-icon { transform: scale(1.08); }
 
 .solution-card h2 {
-    font-size: 1.15rem;
+    font-size: 1.12rem;
     font-weight: 700;
-    color: #0f172a;
-    margin-bottom: 0.8rem;
+    color: var(--navy);
+    margin-bottom: 0.7rem;
     line-height: 1.4;
 }
-
 .solution-card p {
     font-size: 0.88rem;
-    color: #64748b;
-    line-height: 1.75;
-    margin-bottom: 1.2rem;
+    color: var(--slate-500);
+    line-height: 1.8;
+    margin-bottom: 1.3rem;
 }
-
 .solution-card a {
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     font-weight: 600;
-    color: #0d6efd;
+    color: var(--blue);
     text-decoration: none;
     display: inline-flex;
     align-items: center;
     gap: 6px;
     transition: gap 0.2s ease;
 }
-.solution-card a:hover { gap: 10px; }
+.solution-card a:hover { gap: 11px; }
 
-/* ── Carousel Section ─────────────────────────────────────── */
+/* ═══════════════════════════════════════════════════════════
+   CAROUSEL SECTION
+══════════════════════════════════════════════════════════════ */
 .carousel-section {
-    padding: 4rem 0;
-    background: #fff;
+    padding: 4.5rem 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--slate-200);
 }
-
 .carousel-heading {
-    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    font-size: clamp(1rem, 2vw, 1.3rem);
     font-weight: 700;
     text-align: center;
-    letter-spacing: 0.05em;
-    color: #0ea5e9;
+    letter-spacing: 0.1em;
+    color: var(--blue);
     margin-bottom: 2.5rem;
-    text-shadow: none;
+    text-transform: uppercase;
 }
-
 .carousel-item img {
-    height: 68vh;
+    height: 65vh;
     width: 100%;
     object-fit: cover;
 }
-
 .carousel-inner {
-    box-shadow: 0 12px 40px rgba(0,0,0,0.18);
-    border-radius: 20px;
+    box-shadow: var(--shadow-xl);
+    border-radius: var(--radius-lg);
     overflow: hidden;
+    border: 1px solid var(--slate-200);
 }
 
-/* ── Topics / Cards Section ───────────────────────────────── */
+/* ═══════════════════════════════════════════════════════════
+   TOPICS SECTION
+══════════════════════════════════════════════════════════════ */
 .topics-section {
     padding: 5rem 0;
-    background: #f8fafc;
+    background: var(--slate-50);
+    border-top: 1px solid var(--slate-200);
 }
-
 .topics-section h1 {
-    font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
     font-weight: 800;
-    color: #0f172a;
+    color: var(--navy);
     text-align: center;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.3px;
     margin-bottom: 2.5rem;
 }
-
 .topic-card {
-    background: #fff;
-    border: 1px solid #e8edf5;
-    border-radius: 16px;
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: var(--radius-md);
     overflow: hidden;
     height: 100%;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transition: var(--trans);
+    box-shadow: var(--shadow-sm);
 }
-
 .topic-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 16px 40px rgba(0,0,0,0.1);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--blue-mid);
 }
-
 .card-img-top {
     object-fit: cover;
     height: 190px;
     width: 100%;
+    transition: transform 0.4s ease;
 }
+.topic-card:hover .card-img-top { transform: scale(1.04); }
 
 .topic-card h3 {
-    font-size: 1rem;
+    font-size: 0.95rem;
     font-weight: 700;
-    color: #0f172a;
+    color: var(--navy);
     text-align: center;
-    padding: 1rem 1rem 0.5rem;
+    padding: 1rem 1rem 0.4rem;
+}
+.topic-card p {
+    font-size: 0.82rem;
+    color: var(--slate-500);
+    padding: 0 1rem 1.1rem;
+    line-height: 1.65;
 }
 
-.topic-card p {
-    font-size: 0.83rem;
-    color: #64748b;
-    padding: 0 1rem 1rem;
-    line-height: 1.65;
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+    #banner { height: 52vh; }
+    .about-intro-section,
+    .solutions-section,
+    .carousel-section,
+    .topics-section { padding: 3.5rem 0; }
+    .carousel-item img { height: 38vh; }
 }

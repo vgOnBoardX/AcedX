@@ -182,7 +182,7 @@ document.addEventListener('DOMContentLoaded', function () {
       // Auto-login after registration
       Auth.login({ email: email, password: password });
       alertBox.className = 'auth-alert success';
-      alertBox.innerHTML = '<i class="fa-solid fa-circle-check"></i> Account created! Welcome to EduX 🎉 Redirecting…';
+      alertBox.innerHTML = '<i class="fa-solid fa-circle-check"></i> Account created! Welcome to AcedX 🎉 Redirecting…';
       alertBox.classList.remove('d-none');
       setTimeout(function () {
         window.location.href = 'index.html';

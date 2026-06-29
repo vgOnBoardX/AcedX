@@ -1,5 +1,5 @@
 /* =========================================================
-   EduX – Course Enrollment Modal & Cart Logic
+   AcedX – Course Enrollment Modal & Cart Logic
    ========================================================= */
 
 // ── Pricing multipliers for each plan ──────────────────────
@@ -191,12 +191,12 @@ document.getElementById('btn-clear-cart').addEventListener('click', () => {
 // 9. PERSIST CART with localStorage
 // ─────────────────────────────────────────────────────────────
 function saveCart() {
-    localStorage.setItem('edux_cart', JSON.stringify(cart));
+    localStorage.setItem('acedx_cart', JSON.stringify(cart));
 }
 
 function loadCart() {
     try {
-        return JSON.parse(localStorage.getItem('edux_cart')) || [];
+        return JSON.parse(localStorage.getItem('acedx_cart')) || [];
     } catch {
         return [];
     }

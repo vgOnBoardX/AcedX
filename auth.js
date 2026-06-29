@@ -1,11 +1,11 @@
 /**
- * auth.js — EduX Shared Authentication Utility
+ * auth.js — AcedX Shared Authentication Utility
  * Manages user registration, login, logout, and session state
  * using localStorage as the data store.
  */
 
-const AUTH_KEY = 'edux_users';
-const SESSION_KEY = 'edux_session';
+const AUTH_KEY = 'acedx_users';
+const SESSION_KEY = 'acedx_session';
 
 const Auth = {
   /** Return the array of all registered users */

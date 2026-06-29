@@ -97,9 +97,9 @@ document.addEventListener('DOMContentLoaded', function () {
             message: msgEl.value.trim(),
             date:    new Date().toLocaleString()
         };
-        var existing = JSON.parse(localStorage.getItem('edux_messages') || '[]');
+        var existing = JSON.parse(localStorage.getItem('acedx_messages') || '[]');
         existing.push(submission);
-        localStorage.setItem('edux_messages', JSON.stringify(existing));
+        localStorage.setItem('acedx_messages', JSON.stringify(existing));
 
         // ── Show success message ───────────────────────────────────────
         var successBox = document.getElementById('contact-success');
